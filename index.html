@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio — Fedliansyah</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container nav-bar">
+      <h1 class="logo"><a href="#social-loop-contact">Muhamad Fedliansyah</a></h1>
+      <nav class="main-nav">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#portfolio">My self</a>
+        <a href="#projects">Proyek</a>
+        <a href="#social-loop-contact" class="contact-button">Sosial Media</a>
+      </nav>
+      <div class="menu-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <section id="hero" class="hero-section">
+    <div class="container hero-content">
+      <h1>Halo, Saya Fedliansyah</h1>
+      <h2><span class="typing-effect" aria-live="polite"></span></h2>
+    </div>
+  </section>
+
+  <section id="about" class="about-section section-padding">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-text">
+            Saya adalah seorang siswa SMK Wikrama Bogor yang masih belajar tentang pemrograman. Saya memiliki minat besar dalam dunia teknologi dan pengembangan web.
+             Dengan semangat yang tinggi, saya berusaha untuk menjadi yang terbaik untuk diri saya dan berguna untuk orang lain.
+        </div>
+        <div class="about-image">
+          <img src="Bedua.jpg" alt="Avatar Fedliansyah" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title">Teknologi yang digunakan</h2>
+      <p class="subtitle">Saya sudah belajar tentang</p>
+
+      <div class="skills-grid" aria-label="Daftar keahlian">
+        <div class="skill-item"><i class="fab fa-html5" aria-hidden="true"></i><h3>HTML</h3><p>Dasar dalam pemrograman</p></div>
+        <div class="skill-item"><i class="fab fa-css3-alt" aria-hidden="true"></i><h3>CSS</h3><p>Untuk mengstyling HTML</p></div>
+        <div class="skill-item"><i class="fas fa-code" aria-hidden="true"></i><h3>JavaScript</h3><p>Interaksi dalam website</p></div>
+        <div class="skill-item"><i class="fab fa-figma" aria-hidden="true"></i><h3>Figma</h3><p>Desain</p></div>
+        <div class="skill-item"><i class="fas fa-object-ungroup" aria-hidden="true"></i><h3>UI/UX</h3><p>Desain Berfokus Pengguna</p></div>
+        <div class="skill-item"><i class="fab fa-php" aria-hidden="true"></i><h3>PHP</h3><p>Backend dan Data base</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="portfolio-section section-padding">
+    <div class="container">
+      <h2 class="section-title">Kartu Profil</h2>
+
+      <div class="pc-card-wrapper">
+        <div class="pc-behind" aria-hidden="true"></div>
+        <div class="pc-card-shell">
+          <section class="pc-card" role="group" aria-label="Kartu profil">
+            <div class="pc-inside pc-shine" aria-hidden="true"></div>
+            <div class="pc-content" style="display:flex; justify-content:center; align-items:center; height:100%;">
+              <img class="pc-avatar" src="Sendiri.jpg" alt="Avatar Fedliansyah" />
+            </div>
+            <div class="pc-details">
+              <h3>Fedliansyah</h3>
+              <p>Software Engineer & Data analyst</p>
+            </div>
+            <div class="pc-user-info">
+              <div class="pc-user-text">
+                <div class="pc-handle">Media Saya</div>
+                <div class="pc-status" style="color:#4CAF50;">Online</div>
+              </div>
+              <button class="cta-button pc-contact-btn" type="button" onclick="document.getElementById('social-loop-contact').scrollIntoView({behavior:'smooth'})">
+                Lihat Kontak Sosial
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="scroll-stack-section section-padding">
+    <div class="container scroll-stack-container">
+      <h2 class="section-title">Pengalaman Proyek</h2>
+      <p class="subtitle">Saya sudah beberapakali mengerjakan project yaitu</p>
+
+      <div class="scroll-stack-card-area" aria-hidden="false">
+        <div class="scroll-stack-card" data-index="0">
+          <h2></h2>
+          <p></p>
+          <img src="" alt="" style="width:100%; margin-top:10px; border-radius:8px;" />
+          </div>
+        <div class="scroll-stack-card" data-index="0">
+          <h2>Todolist</h2>
+          <p>Membuat list kegiatan</p>
+          <img src="ToDoList.png" alt="Gambar Proyek UI/UX" style="width:100%; margin-top:10px; border-radius:8px;" />
+          </div>
+        <div class="scroll-stack-card" data-index="1">
+          <h2>Website</h2>
+          <p>Membuat tampilan depan sebuah website</p>
+          <img src="M2outbound.png" alt="Gambar Proyek M2 Outbound" style="width:100%; margin-top:10px; border-radius:8px;" />
+        
+        </div>
+        <div class="scroll-stack-card" data-index="2">
+          <h2>Kasir</h2>
+          <p>Membuat cara kerja mesin kasir</p>
+          <img src="Kasir.png" alt="Gambar Proyek Mesin Kasir" style="width:100%; margin-top:10px; border-radius:8px;" />
+        </div>
+      </div>
+
+      <div class="stack-end-spacer" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="social-loop-contact" class="social-loop-section section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title">Sosial & Kontak</h2>
+        <p class="subtitle">Hubungi saya melalui sosial media berikut</p>
+    </div>
+
+    <div class="social-loop-container">
+      <div class="logoloop__track" aria-hidden="false">
+        <ul class="logoloop__list" role="list">
+          <li><a href="https://www.instagram.com/duta_kambingg" class="logoloop__item"><i class="fab fa-instagram"></i><span>Instagram</span></a></li>
+          <li><a href="https:wa.me/6287776663352" class="logoloop__item"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a></li>
+          <li><a href="https://www.linkedin.com/in/muhammad-fedliansyah-ilham-b7b27a388/" class="logoloop__item"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a></li>
+          <li><a href="https://github.com/muhamadfedliansyah-boop" class="logoloop__item"><i class="fab fa-github"></i><span>GitHub</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span>Muhamad Fedliansyah Ilham</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
